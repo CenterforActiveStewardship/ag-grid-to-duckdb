@@ -1,0 +1,26 @@
+[project]
+name = "ag-grid-to-duckdb"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mikhael Gaster", email = "mikhaelgaster@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.5.1",
+    "pydantic>=2.12.5",
+]
+
+[project.scripts]
+ag-grid-to-duckdb = "ag_grid_to_duckdb:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "pytest>=9.0.2",
+]
